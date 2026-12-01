@@ -13,11 +13,11 @@ repos:
         files: \.(sh|bats)$
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.0
+    rev: v0.24.2
     hooks:
       - id: markdownlint-cli2-docker
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
       - id: zizmor
