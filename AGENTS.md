@@ -67,27 +67,6 @@ Tests run in Docker containers, so no local tool installation is required beyond
 LOG_FILE=/tmp/test.log ./backup -v /tmp/backup_vol -r 30 /path/to/dir
 ```
 
-## Project Structure
-
-```text
-incremental-backup/
-├── backup                          # Main backup script
-├── Makefile                        # Task runner with test/lint/format targets (uses Docker)
-├── README.md                       # User documentation
-├── AGENTS.md                       # This file - Agent documentation
-├── LICENSE                         # Mozilla Public License 2.0
-├── .gitignore                      # Git ignore rules for env, IDE, OS, log files
-├── .markdownlint.yaml              # Markdown linting configuration
-├── .pre-commit-config.yaml         # Pre-commit hooks configuration (Docker-based)
-├── tests/
-│   └── backup.bats                # Comprehensive bats test suite (9 tests)
-└── .github/
-    └── workflows/
-        ├── shellcheck.yml         # Shell script linting CI workflow
-        ├── test.yml               # Bats test execution CI workflow
-        └── markdownlint.yml       # Markdown linting CI workflow
-```
-
 ## Development Workflow
 
 ### Before Making Changes
